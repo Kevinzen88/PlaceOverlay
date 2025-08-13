@@ -1,4 +1,4 @@
-# Imagen Flotante
+# Place Overlay
 
 Aplicación en Python con Tkinter para mostrar imágenes flotantes, con modo fantasma y control de movimiento.
 
